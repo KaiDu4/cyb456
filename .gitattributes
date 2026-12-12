@@ -1,0 +1,2 @@
+after.zip filter=lfs diff=lfs merge=lfs -text
+before.zip filter=lfs diff=lfs merge=lfs -text
