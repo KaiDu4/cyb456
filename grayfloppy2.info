@@ -1,0 +1,119 @@
+
+GUYMAGER ACQUISITION INFO FILE
+==============================
+
+Guymager
+========
+
+Version            : 0.8.13-1                                                                                                       
+Version timestamp  : 2021-08-13-12.57.42 UTC                                                                                        
+Compiled with      : gcc 11.2.0                                                                                                     
+libewf version     : 20140807 (not used as Guymager is configured to use its own EWF module)                                        
+libguytools version: 2.1.0                                                                                                          
+Host name          : user-VirtualBox                                                                                                
+Domain name        : (none)                                                                                                         
+System             : Linux user-VirtualBox 6.8.0-149-generic #149~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Oct 28 20:58:45 UTC  x86_64
+
+
+Device information
+==================
+Command executed: bash -c "search="`basename /dev/sdb`: H..t P.......d A..a de.....d" && dmesg | grep -A3 "$search" || echo "No kernel HPA messages for /dev/sdb""
+Information returned:
+----------------------------------------------------------------------------------------------------
+   No kernel HPA messages for /dev/sdb
+
+Command executed: bash -c "smartctl -s on /dev/sdb ; smartctl -a /dev/sdb"
+Information returned:
+----------------------------------------------------------------------------------------------------
+   smartctl 7.2 2020-12-30 r5155 [x86_64-linux-6.8.0-149-generic] (local build)
+   Copyright (C) 2002-20, Bruce Allen, Christian Franke, www.smartmontools.org
+   
+   /dev/sdb: Unknown USB bridge [0x0644:0x0000 (0x200)]
+   Please specify device type with the -d option.
+   
+   Use smartctl -h to get a usage summary
+   
+   smartctl 7.2 2020-12-30 r5155 [x86_64-linux-6.8.0-149-generic] (local build)
+   Copyright (C) 2002-20, Bruce Allen, Christian Franke, www.smartmontools.org
+   
+   /dev/sdb: Unknown USB bridge [0x0644:0x0000 (0x200)]
+   Please specify device type with the -d option.
+   
+   Use smartctl -h to get a usage summary
+
+Command executed: bash -c "hdparm -I /dev/sdb"
+Information returned:
+----------------------------------------------------------------------------------------------------
+   /dev/sdb:
+   
+   ATA device, with non-removable media
+   Standards:
+   	Likely used: 1
+   Configuration:
+   	Logical		max	current
+   	cylinders	0	0
+   	heads		0	0
+   	sectors/track	0	0
+   	--
+   	Logical/Physical Sector size:           512 bytes
+   	device size with M = 1024*1024:           0 MBytes
+   	device size with M = 1000*1000:           0 MBytes 
+   	cache/buffer size  = unknown
+   Capabilities:
+   	IORDY not likely
+   	Cannot perform double-word IO
+   	R/W multiple sector transfer: not supported
+   	DMA: not supported
+   	PIO: pio0
+
+Command executed: bash -c "CIDFILE=/sys/block/$(basename /dev/sdb)/device/cid; echo -n "CID: " ; if [ -e $CIDFILE ] ; then cat $CIDFILE  ; else echo "not available" ; fi "
+Information returned:
+----------------------------------------------------------------------------------------------------
+   CID: not available
+
+Hidden areas: unknown
+
+
+Acquisition
+===========
+
+Linux device            : /dev/sdb                                                           
+Device size             : 1474560 (1.5MB)                                                    
+Format                  : Expert Witness Format, sub-format Guymager - file extension is .Exx
+Image meta data         
+   Batch number         :                                                                    
+   Item number          :                                                                    
+   Contact name         :                                                                    
+   Description          :                                                                    
+   Notes                : TEACV0.0_TEACV0.0                                                  
+Image path and file name: /home/user/Desktop/floppyimage/grayfloppy2.Exx                     
+Info  path and file name: /home/user/Desktop/floppyimage/grayfloppy2.info                    
+Hash calculation        : MD5 and SHA-256                                                    
+Source verification     : off                                                                
+Image verification      : off                                                                
+
+During acquisition, 21 bad sectors have been encountered. They have been replaced by zeroed sectors. The sector numbers are:
+   23, 27, 55, 59-64, 77, 81, 95-96, 99-100,
+   189-190, 220, 226, 256, 2826
+State: Finished successfully (with 21 bad sectors)
+
+MD5 hash                   : 2e599ba0de8bf9718b722e9267856a10                                
+MD5 hash verified source   : --                                                              
+MD5 hash verified image    : --                                                              
+SHA1 hash                  : --                                                              
+SHA1 hash verified source  : --                                                              
+SHA1 hash verified image   : --                                                              
+SHA256 hash                : a5538e34a154fa8ef52883ebc96d3f889fbb25ae468b3cdcadd9bd08f0e93904
+SHA256 hash verified source: --                                                              
+SHA256 hash verified image : --                                                              
+
+Acquisition started: 2026-12-12 14:48:49 (ISO format YYYY-MM-DD HH:MM:SS)   
+Ended              : 2026-12-12 14:54:40 (0 hours, 5 minutes and 50 seconds)
+Acquisition speed  : 0.00 MByte/s (0 hours, 5 minutes and 50 seconds)       
+
+
+Generated image files and their MD5 hashes
+==========================================
+
+No MD5 hashes available (configuration parameter CalcImageFileMD5 is off)
+MD5                               Image file
